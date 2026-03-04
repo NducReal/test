@@ -1,0 +1,6 @@
+Config = { 
+namescript = "Test Hub",  
+logoscript = "117390141608083", 
+tacgia = "sada", 
+} 
+loadstring(game:HttpGet("https://github.com/LuaCrack/ALLVERSIONFIXED/raw/refs/heads/main/ZisBananaVn"))()
